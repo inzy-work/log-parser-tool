@@ -2,7 +2,6 @@
 export function parseLogLines(lines: string[]): any[] {
     return lines.map(line => {
         const [path, ip] = line.trim().split(/\s+/);
-        // console.log('path, ip', path, ip)
         if(isValidIP(ip))
             return { path, ip };
     }).filter(e => e.path && e.ip);
