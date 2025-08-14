@@ -22,3 +22,10 @@ Run the unit tests:
 ```bash
 npm run test
 ```
+
+### Important Code files
+
+/src/lib/*
+/src/pages/*
+/src/tests
+
